@@ -21,3 +21,6 @@ The T-HMI's actual thickness is unmeasured. The 12.5 mm figure is from a review,
 The CardKB2's keycaps might add height above its 1 mm board thickness, which affects the lid.
 Bruce doesn't list the CardKB2 as supported, so the driver is custom.
 Making the keyboard behave like a Cardputer ADV is still undecided. The simpler route is a translation layer on the T-HMI. The full route is reflashing the CardKB2.
+
+
+https://cdn.discordapp.com/attachments/1577914147155345488/1577914147495219272/iu_.png?ex=6b124a90&is=6b10f910&hm=6ee18672f15ddbf027d6b5c47b018925f8ab42c6a93ee109aed90b7bc9ba9367
